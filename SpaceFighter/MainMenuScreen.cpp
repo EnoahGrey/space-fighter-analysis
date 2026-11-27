@@ -62,7 +62,7 @@ void MainMenuScreen::Update(const GameTime& gameTime)
 	{
 		pItem->SetAlpha(alpha);
 		isSelected = pItem->IsSelected();
-		pItem->SetColor(isSelected ? Color::RED : Color::GREEN);
+		pItem->SetColor(isSelected ? Color::RED : Color::GREEN); //was color::WHITE : color::BLUE. Changed to color::RED : color::GREEN -Brandon ***********
 		pItem->SetTextOffset(isSelected ? Vector2::UNIT_X * offset : Vector2::ZERO);
 	}
 
