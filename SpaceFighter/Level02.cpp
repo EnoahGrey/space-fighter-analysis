@@ -44,6 +44,9 @@ void Level02::LoadContent(ResourceManager& resourceManager)
 		AddGameObject(pEnemy);
 	}
 
+	// Setup background
+	SetBackground(resourceManager.Load<Texture>("Textures\\catSpace.png"));
+
 	Level::LoadContent(resourceManager);
 }
 
