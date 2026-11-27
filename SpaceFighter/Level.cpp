@@ -199,7 +199,7 @@ void Level::SpawnExplosion(GameObject *pExplodingObject)
 	const float dramaticEffect = 2.2f;
 	const float scale = scaleToObjectSize * dramaticEffect;
 	pExplosion->Activate(pExplodingObject->GetPosition(), scale);
-	//Message to console when object is destroyed
+	//Message to console when object is destroyed -Brandon *****
 	std::cout << pExplodingObject << "Destroyed at: " << pExplodingObject->GetPosition().X << ", " << pExplodingObject->GetPosition().Y << std::endl;
 }
 
