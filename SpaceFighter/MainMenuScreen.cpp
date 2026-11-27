@@ -23,8 +23,8 @@ void MainMenuScreen::LoadContent(ResourceManager& resourceManager)
 	// Create the menu items
 	const int COUNT = 2;
 	MenuItem *pItem;
-	Font::SetLoadSize(20, true);
-	Font *pFont = resourceManager.Load<Font>("Fonts\\arial.ttf");
+	Font::SetLoadSize(40, true); // was 20. Changed to 40 -Brandon ***********
+	Font* pFont = resourceManager.Load<Font>("Fonts\\ariblk.ttf"); //was "Fonts\\arial.ttf". Changed to "Fonts\\ariblk.ttf" -Brandon ***********
 
 	SetDisplayCount(COUNT);
 
@@ -62,7 +62,7 @@ void MainMenuScreen::Update(const GameTime& gameTime)
 	{
 		pItem->SetAlpha(alpha);
 		isSelected = pItem->IsSelected();
-		pItem->SetColor(isSelected ? Color::WHITE : Color::BLUE);
+		pItem->SetColor(isSelected ? Color::RED : Color::GREEN);
 		pItem->SetTextOffset(isSelected ? Vector2::UNIT_X * offset : Vector2::ZERO);
 	}
 
