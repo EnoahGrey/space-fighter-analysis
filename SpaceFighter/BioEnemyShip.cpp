@@ -15,9 +15,11 @@ void BioEnemyShip::Update(const GameTime& gameTime)
 {
 	if (IsActive())
 	{
-		// to change the actual patern of the ship's movement, you would need to add a 'y' component
+		
 		float x = sin(gameTime.GetTotalTime() * Math::PI + GetIndex());
 		x *= GetSpeed() * gameTime.GetElapsedTime() * 1.4f;
+
+		// to change the actual patern of the ship's movement, you would need to add a 'y' component
 		float y = cos(gameTime.GetTotalTime() * Math::PI + GetIndex()); //added a 'y' component to the movement pattern
 		y *= GetSpeed() * gameTime.GetElapsedTime() * 1.4f;
 		TranslatePosition(x, y);
